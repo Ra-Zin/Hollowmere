@@ -11,6 +11,8 @@ namespace Hollowmere
         [SerializeField] private float worldPadding = 0.25f;
         [SerializeField] private float screenPadding = 8f;
 
+        public PlayerKnowledge Knowledge { get; } = new PlayerKnowledge();
+
         private IInteractable currentInteractable;
         private GameObject currentInteractableObject;
 
