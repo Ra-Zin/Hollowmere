@@ -135,7 +135,7 @@ namespace Hollowmere
             string promptText = $"[E] {currentInteractable.InteractionPrompt}";
 
             float width = 500f;
-            float height = 70f;
+            float height = 200f;
 
             float guiY = Screen.height - screenPos.y;
 
