@@ -434,7 +434,7 @@ GameObject:
   - component: {fileID: 324341237}
   - component: {fileID: 324341236}
   - component: {fileID: 324341235}
-  - component: {fileID: 324341234}
+  - component: {fileID: 324341239}
   m_Layer: 0
   m_Name: TestClueObject2
   m_TagString: Untagged
@@ -442,20 +442,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &324341234
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 324341233}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 721d4df66ed5e89499935871a711e02b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Hollowmere.DebugInteractable
-  prompt: Inspect object
-  message: You inspected the text object
 --- !u!65 &324341235
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -549,6 +535,21 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &324341239
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 324341233}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7586f7e4ad3e98241ab3fbcc9dd31890, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Hollowmere.ClueInteractable
+  prompt: Inspect clue
+  clueId: clue.test.muddy_footprint
+  journalText: A muddy footprint...
 --- !u!1 &504292763
 GameObject:
   m_ObjectHideFlags: 0
@@ -896,11 +897,12 @@ MonoBehaviour:
   m_GameObject: {fileID: 898845598}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 721d4df66ed5e89499935871a711e02b, type: 3}
+  m_Script: {fileID: 11500000, guid: 7586f7e4ad3e98241ab3fbcc9dd31890, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Hollowmere.DebugInteractable
-  prompt: Inspect object
-  message: You inspected the text object
+  m_EditorClassIdentifier: Assembly-CSharp::Hollowmere.ClueInteractable
+  prompt: Inspect clue
+  clueId: clue.test.muddy_footprint
+  journalText: A muddy footprint...
 --- !u!1 &961739749
 GameObject:
   m_ObjectHideFlags: 0
