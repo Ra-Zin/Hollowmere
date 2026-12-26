@@ -1,5 +1,7 @@
 ﻿<Solution>
+  <Project Path="Hollowmere.Core.Tests.csproj" />
   <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="Hollowmere.Core.csproj" />
   <Project Path="Hollowmere.Runtime.Tests.csproj" />
   <Project Path="Hollowmere.Runtime.csproj" />
   <Project Path="Assembly-CSharp-Editor.csproj" />

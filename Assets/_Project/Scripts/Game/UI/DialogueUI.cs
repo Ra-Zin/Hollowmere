@@ -24,7 +24,7 @@ namespace Hollowmere
         private bool HasRequiredReferences()
         {
             // returns true only if all three parts exists
-            return dialoguePanel != null || speakerText != null || bodyText != null;
+            return dialoguePanel != null && speakerText != null && bodyText != null;
         }
 
         private void Start()

@@ -6,8 +6,13 @@ namespace Hollowmere
 {
     public class PlayerInteraction : MonoBehaviour
     {
+        // player's eyes 
         [SerializeField] private Camera playerCamera;
+
+        // how close/far player must be to interact with things ?
         [SerializeField] private float reach = 50f;
+
+        // how high should the prompt flow from the interactable object ?
         [SerializeField] private float worldPadding = 0.25f;
         [SerializeField] private float screenPadding = 8f;
 

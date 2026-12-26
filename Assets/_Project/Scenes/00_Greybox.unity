@@ -277,6 +277,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   playerCamera: {fileID: 2034218333}
   moveSpeed: 5
+  jumpHeight: 1.5
   lookSensitivity: 0.08
   gravity: -20
 --- !u!114 &10705789
@@ -294,7 +295,7 @@ MonoBehaviour:
   playerCamera: {fileID: 2034218333}
   reach: 50
   worldPadding: 0.25
-  screenPadding: 8
+  screenPadding: 0
 --- !u!1 &203844586
 GameObject:
   m_ObjectHideFlags: 0
@@ -1294,6 +1295,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Hollowmere.FixedMysteryManager
   accusationPanel: {fileID: 1045335955}
   accusationText: {fileID: 497286417}
+  playerInteraction: {fileID: 0}
+  minimumEvidenceCount: 3
 --- !u!1 &950014317
 GameObject:
   m_ObjectHideFlags: 0
